@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="styles/main.css">
+    <title>Login Page</title>
+</head>
+<body>
+    <header class="app-header p-3">
+        <div class="container  ">
+            <!-- App logo and title -->
+            <div class="logo-section d-flex justify-content-between align-items-center">
+                <!-- Font Awesome icon for blockchain/vote theme -->
+                <div class="brand">
+                    <i class="fas fa-vote-yea"></i>
+                    <h1>BlockVote</h1>
+                </div>
+                <p class="tagline">Cast Your Vote Safely and Veritably</p>
+            </div>
+            
+        </div>
+    </header>
+
+    <div class="main-container">
+        <div class="position-absolute top-50 start-50 translate-middle">
+            <!-- Wallet connection area -->
+                <!-- This button will trigger wallet connection -->
+                <!-- onclick calls a JavaScript function when clicked -->
+            <div class="card text-center">
+                
+                <div class="card-body">
+                    <img src="https://www.figma.com/community/resource/ad81a042-6cf3-4595-b892-b82ba0725d5c/thumbnail" class="img-fluid" alt="">
+                    <h5 class="card-title">
+                        Connect to Metamask</h5>
+                    <p class="card-text">To get started, please connect your Ethereum wallet.</p>
+                    <button id="connect-wallet-btn" class="btn btn-primary wallet-btn" onclick="connectWallet()">Connect Wallet</button>
+                </div>
+            </div>
+        </div>
+        
+
+    </div>
+
+
+
+    <script src="scripts/web3.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
